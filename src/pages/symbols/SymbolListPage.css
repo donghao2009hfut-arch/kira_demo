@@ -1,0 +1,122 @@
+/* 去掉 Header 内 Tabs 底部线条 */
+.symbol-page {
+  height: calc(100vh - 60px); /* 减去 Header 高度 */
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* 让 Table 的 wrapper 填满剩余空间 */
+.symbol-page .ant-table-wrapper {
+  flex: 1;
+  overflow: hidden;
+}
+
+/* 表格内容区自适应高度 */
+.symbol-page .ant-table-body {
+  overflow-y: auto !important;
+}
+
+/* 分页固定在底部 */
+.symbol-page .ant-pagination {
+  padding: 12px 16px;
+  margin: 0 !important;
+  background: var(--color-bg-primary);
+  border-top: 1px solid var(--color-border);
+  flex-shrink: 0;
+}
+
+/* 标的名称可点击样式 */
+.name-link {
+  cursor: pointer;
+  color: #1677ff;
+}
+
+.name-link:hover {
+  text-decoration: underline;
+}
+
+/* ===== 移动端卡片列表 ===== */
+.mobile-list {
+  height: calc(100vh - 52px);
+  overflow-y: auto;
+  background: var(--color-bg-secondary);
+}
+
+.mobile-card {
+  display: flex;
+  align-items: center;
+  padding: 12px 16px;
+  background: var(--color-bg);
+  border-bottom: 1px solid var(--color-border);
+  cursor: pointer;
+  gap: 12px;
+}
+
+.mobile-card:active {
+  background: var(--color-bg-hover);
+}
+
+.mobile-card-left {
+  flex: 1;
+  min-width: 0;
+}
+
+.mobile-card-code {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.mobile-card-name {
+  font-size: 12px;
+  color: var(--color-text-secondary);
+  margin-top: 2px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.mobile-card-mid {
+  text-align: right;
+  min-width: 80px;
+}
+
+.mobile-card-right {
+  flex-shrink: 0;
+}
+
+/* 移动端分页居中 */
+.mobile-list .ant-pagination {
+  text-align: center;
+  padding: 12px 0;
+}
+
+/* 移动端搜索框 */
+.mobile-search {
+  padding: 10px 16px;
+  background: var(--color-bg);
+  border-bottom: 1px solid var(--color-border);
+  position: sticky;
+  top: 0;
+  z-index: 5;
+}
+
+.mobile-search .ant-input-affix-wrapper {
+  width: 100%;
+}
+
+/* 无限滚动哨兵 */
+.mobile-sentinel {
+  text-align: center;
+  padding: 16px;
+  color: var(--color-text-secondary);
+}
+
+/* 全部加载完提示 */
+.mobile-end {
+  text-align: center;
+  padding: 16px;
+  font-size: 12px;
+  color: var(--color-text-secondary);
+}

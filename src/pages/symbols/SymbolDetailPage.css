@@ -1,0 +1,131 @@
+/* 详情页容器 */
+.detail-page {
+  min-height: 100vh;
+  background: var(--color-bg-primary);
+  color: var(--color-text-primary);
+  padding-bottom: 40px;
+}
+
+.detail-loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* 顶部导航 */
+.detail-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 20px;
+  background: var(--color-bg-secondary);
+  border-bottom: 1px solid var(--color-border);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.detail-back {
+  flex-shrink: 0;
+}
+
+.detail-title-group {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.detail-code {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.detail-name {
+  font-size: 14px;
+  color: var(--color-text-secondary);
+}
+
+/* 价格区域 */
+.detail-price-section {
+  padding: 20px 20px 16px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.detail-price {
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.detail-currency {
+  font-size: 16px;
+  font-weight: 400;
+  opacity: 0.7;
+}
+
+.detail-change {
+  font-size: 16px;
+  margin-top: 4px;
+}
+
+/* 指标网格 */
+.detail-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-left: 1px solid var(--color-border);
+  border-top: 1px solid var(--color-border);
+  margin: 0;
+}
+
+.detail-grid-item {
+  display: flex;
+  flex-direction: column;
+  padding: 10px 16px;
+  border-right: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.detail-grid-label {
+  font-size: 12px;
+  color: var(--color-text-secondary);
+  margin-bottom: 4px;
+}
+
+.detail-grid-value {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* 公司简介区域 */
+.detail-section {
+  padding: 16px 20px;
+  border-top: 1px solid var(--color-border);
+  margin-top: 8px;
+}
+
+.detail-section-title {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.detail-about {
+  font-size: 13px;
+  color: var(--color-text-secondary);
+  line-height: 1.7;
+  margin: 8px 0 0;
+}
+
+/* 深色模式适配 */
+.detail-dark .detail-desc .ant-descriptions-item-label {
+  color: #888;
+}
+
+/* 响应式：小屏改为2列 */
+@media (max-width: 768px) {
+  .detail-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
